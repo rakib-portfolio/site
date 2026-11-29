@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Rakibul Islam</title>
+<meta name="description" content="Send a project brief, ask for a quote or say hello. Based in Kushtia, Bangladesh, working with clients remotely.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Contact — Rakibul Islam">
+<meta property="og:description" content="Send a project brief, ask for a quote or say hello. Based in Kushtia, Bangladesh, working with clients remotely.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rakibul Islam">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Rakibul Islam">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+<script src="theme.js"></script>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="app">
+<aside class="side-col" id="side">
+<a class="brand" href="index.html" aria-label="Rakibul Islam — home">
+  <span class="brand-mark">RI</span>
+  <span class="brand-txt"><b>Rakibul Islam</b><small>Accountant · Developer</small></span>
+</a>
+<button class="cmd-btn" id="cmdBtn" type="button" aria-label="Search (Ctrl K)">
+  <i class="bi bi-search" aria-hidden="true"></i><span>Search...</span><kbd>Ctrl K</kbd>
+</button>
+<nav class="side-menu" aria-label="Main navigation"><a class="nl" href="index.html"><i class="bi bi-house-door-fill" style="--ic:#3daee9"></i><span>Home</span></a><a class="nl" href="about.html"><i class="bi bi-person-badge-fill" style="--ic:#27ae60"></i><span>About</span></a><a class="nl" href="services.html"><i class="bi bi-tools" style="--ic:#16a085"></i><span>Services</span></a><a class="nl" href="blog.html"><i class="bi bi-journal-richtext" style="--ic:#e67e22"></i><span>Blog</span></a><a class="nl" href="gallery.html"><i class="bi bi-images" style="--ic:#9b59b6"></i><span>Gallery</span></a><a class="nl active" href="contact.html" aria-current="page"><i class="bi bi-envelope-fill" style="--ic:#e74c3c"></i><span>Contact</span></a><a class="nl" href="documents.html"><i class="bi bi-folder2-open" style="--ic:#f39c12"></i><span>Documents</span></a></nav>
+<div class="side-bottom">
+  <button class="nl nl-btn" type="button" data-bs-toggle="modal" data-bs-target="#cvModal"><i class="bi bi-file-earmark-person" style="--ic:#c0392b"></i><span>Resume / CV</span></button>
+  <a class="nl" data-linkedin href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener"><i class="bi bi-linkedin" style="--ic:#0a66c2"></i><span>LinkedIn</span></a>
+  <div class="side-tools">
+    <button class="theme-mini" type="button" data-theme-toggle aria-label="Toggle theme"><i class="bi bi-sun"></i><span>Theme</span></button>
+    <div class="accents" role="group" aria-label="Colour"><i role="button" tabindex="0" data-accent-dot="blue" class="a0" title="Colour: blue" aria-label="Colour blue" style="background:#3daee9"></i><i role="button" tabindex="0" data-accent-dot="emerald" class="a1" title="Colour: emerald" aria-label="Colour emerald" style="background:#2f9e63"></i><i role="button" tabindex="0" data-accent-dot="amber" class="a2" title="Colour: amber" aria-label="Colour amber" style="background:#f0a020"></i><i role="button" tabindex="0" data-accent-dot="rose" class="a3" title="Colour: rose" aria-label="Colour rose" style="background:#e5546c"></i><i role="button" tabindex="0" data-accent-dot="violet" class="a4" title="Colour: violet" aria-label="Colour violet" style="background:#8b5cf6"></i></div>
+  </div>
+</div>
+</aside>
+<div class="backdrop" id="backdrop"></div>
+<div class="main-col">
+<header class="topbar">
+<button id="menuBtn" class="icon-btn" type="button" aria-label="Open menu"><i class="bi bi-list"></i></button>
+<div class="tb-title"><span class="tb-h1">Contact</span></div>
+<div class="tb-right">
+  <div class="wsw d-none d-xl-inline-flex" role="group" aria-label="Page width"><button type="button" data-w="mid" title="Mid width (1200px)"><i class="bi bi-arrows-angle-contract"></i></button><button type="button" data-w="default" title="Default (1366px)"><i class="bi bi-display"></i></button><button type="button" data-w="full" title="Full width"><i class="bi bi-arrows-fullscreen"></i></button></div>
+  <button class="icon-btn" type="button" data-cmdk aria-label="Search (Ctrl K)" title="Search"><i class="bi bi-search"></i></button>
+  <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme"><i class="bi bi-sun"></i></button>
+</div>
+</header>
+<main class="content" id="main">
+<h1 class="sr-only">Contact</h1>
+<div class="contact-grid">
+  <section class="contact-card">
+    <h2 class="section-title" style="margin-top:0"><i class="bi bi-send"></i>Send a message</h2>
+    <p style="font-size:13.5px;color:var(--muted);margin:6px 0 18px">Tell me what you need, your deadline and any files you already have. I read every message myself and reply with questions or a quote.</p>
+    <form id="contactForm" class="needs-validation" novalidate>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Leave this field empty">
+      <div class="row g-3">
+        <div class="col-sm-6"><label class="form-label" for="cName">Name</label><input class="form-control" id="cName" name="name" required autocomplete="name"></div>
+        <div class="col-sm-6"><label class="form-label" for="cEmail">Email</label><input class="form-control" id="cEmail" type="email" name="email" required autocomplete="email"></div>
+        <div class="col-12"><label class="form-label" for="cSubject">Subject</label><input class="form-control" id="cSubject" name="subject" required placeholder="e.g. Cost sheet for a packaging unit"></div>
+        <div class="col-12">
+          <label class="form-label" for="cBudget">Budget <span class="muted" style="font-weight:400">(optional)</span></label>
+          <select class="form-select" id="cBudget" name="budget">
+            <option value="">Not sure yet</option>
+            <option>Under $100</option>
+            <option>$100 – $300</option>
+            <option>$300 – $700</option>
+            <option>$700+</option>
+          </select>
+        </div>
+        <div class="col-12"><label class="form-label" for="cMessage">Message</label><textarea class="form-control" id="cMessage" name="message" rows="5" required placeholder="What are you trying to fix or build?"></textarea></div>
+        <div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+          <button class="btn-grad" type="submit" id="contactBtn"><i class="bi bi-send"></i>Send message</button>
+          <span class="small muted">Replies within one working day, Sunday–Thursday.</span>
+        </div>
+        <div class="col-12">
+          <div id="okMsg" class="alert alert-success mb-0 d-none" role="status">Thank you! Your message has been sent.</div>
+          <div id="errMsg" class="alert alert-danger mb-0 d-none" role="alert">Could not send. Please try again, or email me directly.</div>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <div class="d-flex flex-column gap-3">
+    <section class="contact-card">
+      <h2 class="section-title" style="margin-top:0"><i class="bi bi-person-lines-fill"></i>Direct contact</h2>
+      <div class="quick-links mt-2">
+        <div class="quick-link">
+          <i class="bi bi-envelope" aria-hidden="true"></i>
+          <span><small>Email</small><a href="mailto:rakib.kst7@gmail.com">rakib.kst7@gmail.com</a></span>
+          <button class="copy-mini" type="button" data-copy="rakib.kst7@gmail.com" aria-label="Copy email address"><i class="bi bi-clipboard"></i></button>
+        </div>
+        <a class="quick-link" href="https://wa.me/8801723270948" target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp" aria-hidden="true"></i>
+          <span><small>WhatsApp</small>+880 1723 270948</span>
+          <i class="bi bi-box-arrow-up-right ms-auto" style="font-size:11px" aria-hidden="true"></i>
+        </a>
+        <a class="quick-link" href="tel:+8801723270948">
+          <i class="bi bi-telephone" aria-hidden="true"></i>
+          <span><small>Phone</small>+880 1723 270948</span>
+        </a>
+        <a class="quick-link" href="https://maps.google.com/?q=Kushtia,Bangladesh" target="_blank" rel="noopener">
+          <i class="bi bi-geo-alt" aria-hidden="true"></i>
+          <span><small>Based in</small>Kushtia, Bangladesh</span>
+          <i class="bi bi-box-arrow-up-right ms-auto" style="font-size:11px" aria-hidden="true"></i>
+        </a>
+      </div>
+      <div class="pill ok mt-3"><span class="dot" style="width:6px;height:6px;border-radius:50%;background:var(--ok)"></span>Taking on new work now</div>
+      <p class="small mb-0 mt-2" style="color:var(--muted)">Replies within one working day, Sunday to Thursday, Bangladesh time. If a deadline is tight, put the date in the subject line.</p>
+    </section>
+
+    <section class="contact-card">
+      <h2 class="section-title" style="margin-top:0"><i class="bi bi-lightning-charge"></i>Quick answers</h2>
+      <div class="d-flex flex-column gap-3 mt-2">
+        <div><b class="small d-block mb-1"><i class="bi bi-calendar-event" style="color:var(--accent-2)"></i> Availability</b><span class="small" style="color:var(--muted)">Taking on new work now; larger projects are booked two to three weeks ahead.</span></div>
+        <div><b class="small d-block mb-1"><i class="bi bi-credit-card" style="color:var(--accent-2)"></i> Payment</b><span class="small" style="color:var(--muted)">Bank transfer, bKash, Nagad or PayPal. Half up front, half on delivery.</span></div>
+        <div><b class="small d-block mb-1"><i class="bi bi-clock-history" style="color:var(--accent-2)"></i> Turnaround</b><span class="small" style="color:var(--muted)">Template edits take 2–4 days; a report pack about a week; websites 1–2 weeks.</span></div>
+        <div><b class="small d-block mb-1"><i class="bi bi-file-earmark-person" style="color:var(--accent-2)"></i> Before you ask</b><span class="small" style="color:var(--muted)">The <a href="about.html" style="color:var(--accent-2)">About page</a> has the background, and the <a href="services.html" style="color:var(--accent-2)">Services page</a> has sample prices and an instant estimate.</span></div>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+<footer class="footer">
+  <script src="components/footer.js"></script>
+</footer>
+</div>
+</div>
+<nav class="tabbar" aria-label="Quick navigation"><a class="" href="index.html"><i class="bi bi-house-door"></i><span>Home</span></a><a class="" href="services.html"><i class="bi bi-tools"></i><span>Services</span></a><a class="" href="gallery.html"><i class="bi bi-images"></i><span>Gallery</span></a><a class="" href="blog.html"><i class="bi bi-journal-text"></i><span>Blog</span></a><a class="" href="documents.html"><i class="bi bi-folder2-open"></i><span>Docs</span></a></nav>
+<div class="modal fade" id="cvModal" tabindex="-1" aria-labelledby="cvTitle" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+  <div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title" id="cvTitle">Resume / CV</h5><button class="btn btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body text-center py-4">
+      <div class="avatar mx-auto mb-3" style="width:64px;height:64px;font-size:22px;flex:none">RI</div>
+      <h6 class="mb-1">Rakibul Islam — CV</h6>
+      <p class="small mb-3" style="color:var(--muted)">Accounting, costing and web development. Updated 2026.</p>
+      <a id="cvDownload" class="btn-grad me-2" target="_blank" rel="noopener"><i class="bi bi-download"></i> Download CV</a>
+      <a id="cvView" class="btn-ghost" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> View online</a>
+    </div>
+  </div>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
