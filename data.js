@@ -917,13 +917,13 @@ const DOCS = [
   { id: 'YOUR_FILE_ID_REC',   t: 'Recommendation Letter',    cat: 'Training & Internship',    d: 'Reference letter' },
   
   { id: '1IFcdgjSiWGU8pvv1naaQ_YVdUlqNdf1H',  t: 'Passport Copy',       cat: 'Passport & NID',    d: 'Passport information page (PDF)', lock: true },
-  { id: 'YOUR_FILE_ID_PASS',  t: 'National ID',                         cat: 'Passport & NID',    d: 'Passport information page (PDF)', lock: true },
+  { id: 'YOUR_FILE_ID_PASS',                  t: 'National ID',                         cat: 'Passport & NID',    d: 'Passport information page (PDF)', lock: true },
   { id: '1pNrWn8twphD2dX23cldY6cC2tluGRJ4Q',  t: 'Signature',           cat: 'Passport & NID',    d: 'Passport information page (PDF)', lock: true },
-  { id: '1xpLzkHGT7Ifjtuih-hVQfiJmbg6E4KVd', t: 'Passport-size Photo',  cat: 'Passport & NID',    d: 'Recent photo (PDF)' },
+  { id: '1xpLzkHGT7Ifjtuih-hVQfiJmbg6E4KVd',  t: 'Passport-size Photo',  cat: 'Passport & NID',    d: 'Recent photo (PDF)' },
 
-  { id: '1wX6gfxxNcwIkezPwZhk5jCfNvYwtoWoS',   t: 'Training Certificates',    cat: 'CV',    d: 'CV-General' },
-  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'Internship Certificates',  cat: 'CV',    d: 'CV-Europass' },
-  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'Internship Certificates',  cat: 'CV',    d: 'CV-Canada' },
+  { id: '1wX6gfxxNcwIkezPwZhk5jCfNvYwtoWoS',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-General' },
+  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Europass' },
+  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Canada' },
 
   { id: '11RtDv16TcJWHH2fQv0qKDKTJS_Q3Gu4l',   t: 'Expense Report - June-26',      cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
   { id: '1WjU6Wg8bZ7a9g1lgjEBdc9O3aHupSsnL',   t: 'Expense Report - July-26',      cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
