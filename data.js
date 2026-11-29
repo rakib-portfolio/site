@@ -921,10 +921,10 @@ const DOCS = [
   { id: '1pNrWn8twphD2dX23cldY6cC2tluGRJ4Q',  t: 'Signature',           cat: 'Passport & NID',    d: 'Passport information page (PDF)', lock: true },
   { id: '1xpLzkHGT7Ifjtuih-hVQfiJmbg6E4KVd',  t: 'Passport-size Photo',  cat: 'Passport & NID',    d: 'Recent photo (PDF)' },
 
-  { id: '1wX6gfxxNcwIkezPwZhk5jCfNvYwtoWoS',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-General' },
-  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Europass' },
-  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Canada' },
-  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-MS File' },
+  { id: '1IHqC10fyD8qnNIFmIHae7IPhhJWrwYCR',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-General' },
+  { id: '1Yt5nW6dpv8lO7Ru4IOsYE5sK3uA_LE5W',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Europass' },
+  { id: '1g4WQtzwFEC8ri3lr_jBVtqMwliEuIlrD',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Canada' },
+  { id: '1oyp5hHLaj0B6MiWm81VtKYYHaGn0d80Z',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-MS File' },
 
   { id: '11RtDv16TcJWHH2fQv0qKDKTJS_Q3Gu4l',   t: 'Expense Report - June-26',      cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
   { id: '1WjU6Wg8bZ7a9g1lgjEBdc9O3aHupSsnL',   t: 'Expense Report - July-26',      cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
