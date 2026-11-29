@@ -924,6 +924,7 @@ const DOCS = [
   { id: '1wX6gfxxNcwIkezPwZhk5jCfNvYwtoWoS',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-General' },
   { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Europass' },
   { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Canada' },
+  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-MS File' },
 
   { id: '11RtDv16TcJWHH2fQv0qKDKTJS_Q3Gu4l',   t: 'Expense Report - June-26',      cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
   { id: '1WjU6Wg8bZ7a9g1lgjEBdc9O3aHupSsnL',   t: 'Expense Report - July-26',      cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
