@@ -1,0 +1,4 @@
+01.Ei site er Functionality Same thakbe, kintu color & design er age jei site korecile background white er upor 1366px default main body border-radius chara temon hobe. site shape rounded hobe na. tobe theme, color change er option thakbe. jemonta ekhane ace. tope e hire me button, cart button, thakbe na only size change, search & theme button thakbe.
+02. Search Icon e click korle je search page asce sekhane ESC er pase ekta cross icon add koro jeno icon e click korle search page cole jai.
+03. slider thik ache 
+03.Main enu te Home, About, Services, Blog, Gallery & Contact menu thakbe. er sathe ekta menu add hobe jekhane amar proyojonio academic papers & others papers, photo, passport, sign pdf akare thakbe ebong download kora jebe. menu design same ager site design er moto hobe. hire me button thakbe na. age jemon resume/cv, linkedin, hire me cilo temon hobe.  
