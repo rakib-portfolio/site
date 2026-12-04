@@ -917,9 +917,9 @@ const DOCS = [
   { id: 'YOUR_FILE_ID_REC',   t: 'Recommendation Letter',    cat: 'Training & Internship',    d: 'Reference letter' },
   
   { id: '1IFcdgjSiWGU8pvv1naaQ_YVdUlqNdf1H',  t: 'Passport Copy',       cat: 'Passport & NID',    d: 'Passport information page (PDF)', lock: true },
-  { id: 'YOUR_FILE_ID_PASS',                  t: 'National ID',                         cat: 'Passport & NID',    d: 'Passport information page (PDF)', lock: true },
-  { id: '1pNrWn8twphD2dX23cldY6cC2tluGRJ4Q',  t: 'Signature',           cat: 'Passport & NID',    d: 'Passport information page (PDF)', lock: true },
-  { id: '1xpLzkHGT7Ifjtuih-hVQfiJmbg6E4KVd',  t: 'Passport-size Photo',  cat: 'Passport & NID',    d: 'Recent photo (PDF)' },
+  { id: '1ClBU526Gjc4BIQognjKbL4DM1w9XTtFM',  t: 'National ID',         cat: 'Passport & NID',    d: 'National ID Card (PDF)', lock: true },
+  { id: '1pNrWn8twphD2dX23cldY6cC2tluGRJ4Q',  t: 'Signature',           cat: 'Passport & NID',    d: 'Signature (PDF)', lock: true },
+  { id: '1xpLzkHGT7Ifjtuih-hVQfiJmbg6E4KVd',  t: 'Passport-size Photo', cat: 'Passport & NID',    d: 'Recent photo (PDF)' },
 
   { id: '1IHqC10fyD8qnNIFmIHae7IPhhJWrwYCR',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-General' },
   { id: '1Yt5nW6dpv8lO7Ru4IOsYE5sK3uA_LE5W',   t: 'CV/Resume',  cat: 'CV',    d: 'CV-Europass' },
