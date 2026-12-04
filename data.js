@@ -932,8 +932,8 @@ const DOCS = [
   { id: '10z9Zpb_DZET6kVO2J0y7PIhk0HJy2Uyx',   t: 'Expense Report - September-26', cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
   { id: '1Agzbkuhnm4BX2lR-5dD23YJIze9rb8NP',   t: 'Expense Report - October-26',   cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
   { id: '11Q1xBquTDS6RnHIJy5GoTPNAqm42i4rE',   t: 'Expense Report - November-26',  cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
-  { id: 'YOUR_FILE_ID_REC',   t: 'Expense Report - December-26',  cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
-  { id: 'YOUR_FILE_ID_REC',   t: 'Exp. Report - June To December-26',  cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
+  { id: '1zY7oWdN_OmRONaXW7PmMzlTZwfrsb1YY',   t: 'Expense Report - December-26',  cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
+  { id: '1zY7oWdN_OmRONaXW7PmMzlTZwfrsb1YY',   t: 'Exp. Report - June To December-26',  cat: 'Report-Jute Mill',    d: 'Monthly Expense Report' },
 ];
 (function () {
   for (var i = SITE_INDEX.length - 1; i >= 0; i--) if (/shop\.html/.test(SITE_INDEX[i].u || '')) SITE_INDEX.splice(i, 1);
