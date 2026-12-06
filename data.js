@@ -899,17 +899,17 @@ Object.keys(DEMOS).forEach(k => DEMOS[k].items.forEach(x => {
    Remove lock:true from an item to allow direct download.
    ========================================================================= */
 const DOCS = [
-  { id: '1SDOU3MTMMukcO8He_JyIb-ES6HSBkvdL',   t: 'SSC Certificate',       cat: 'Academic Papers', d: 'Secondary School Certificate' },
-  { id: '1LndZj9cWZl0kfxujax1D4FXDMgH3XFCu',   t: 'SSC Marksheet',         cat: 'Academic Papers', d: 'Secondary School Certificate' },
-  { id: '1jz1XG63r6i5Kvf5llokGnuhAWzF--qlf',   t: 'HSC Certificate',       cat: 'Academic Papers', d: 'Higher Secondary Certificate' },
-  { id: '1SUNqhQpZziNFBHP3JgLcJ3hquwM7bjbM',   t: 'HSC Marksheet',         cat: 'Academic Papers', d: 'Higher Secondary Certificate' },
-  { id: '1s0lJw-kKsbwqqgGLJfdi_tg_DPhcruMO',   t: 'Bachelor Certificate',  cat: 'Academic Papers', d: 'Bachelor degree papers' },
-  { id: '1Uv-Tuu9AHvJZwB2GNZFZ4gPzZQzmSUTq',   t: 'Bachelor Transcript',   cat: 'Academic Papers', d: 'Bachelor degree papers' },
-  { id: '1fHciR3qe6keaqHD1AMvgElIeQKIpJhlB',   t: 'MBA Certificate',       cat: 'Academic Papers', d: 'Accounting & Information Systems' },
-  { id: '16BvYdewgUt9HHE-AOytU13BLBraKUlif',   t: 'MBA Transcript',        cat: 'Academic Papers', d: 'Accounting & Information Systems' },
-  { id: '10oNgGXP6AZYl8rIgpmJ6k5Dchtjcke60',   t: 'MBA Transcript Notary', cat: 'Academic Papers', d: 'Accounting & Information Systems' },
-  { id: '1qvD1uFvEgDMrbO-x0EtrWtxpGJDeCB2U',   t: 'MBS Certificate',       cat: 'Academic Papers', d: 'Management' },
-  { id: '1a-Ep9WXKkq6dqtYB3u0mEWVdSG0dgbJw',   t: 'MBS Transcript',        cat: 'Academic Papers', d: 'Management' },
+  { id: '1SDOU3MTMMukcO8He_JyIb-ES6HSBkvdL',   t: 'SSC Certificate',       cat: 'Academic Papers', d: 'Secondary School Certificate', lock: true },
+  { id: '1LndZj9cWZl0kfxujax1D4FXDMgH3XFCu',   t: 'SSC Marksheet',         cat: 'Academic Papers', d: 'Secondary School Certificate', lock: true },
+  { id: '1jz1XG63r6i5Kvf5llokGnuhAWzF--qlf',   t: 'HSC Certificate',       cat: 'Academic Papers', d: 'Higher Secondary Certificate', lock: true },
+  { id: '1SUNqhQpZziNFBHP3JgLcJ3hquwM7bjbM',   t: 'HSC Marksheet',         cat: 'Academic Papers', d: 'Higher Secondary Certificate', lock: true },
+  { id: '1s0lJw-kKsbwqqgGLJfdi_tg_DPhcruMO',   t: 'Bachelor Certificate',  cat: 'Academic Papers', d: 'Bachelor degree papers', lock: true },
+  { id: '1Uv-Tuu9AHvJZwB2GNZFZ4gPzZQzmSUTq',   t: 'Bachelor Transcript',   cat: 'Academic Papers', d: 'Bachelor degree papers', lock: true },
+  { id: '1fHciR3qe6keaqHD1AMvgElIeQKIpJhlB',   t: 'MBA Certificate',       cat: 'Academic Papers', d: 'Accounting & Information Systems', lock: true },
+  { id: '16BvYdewgUt9HHE-AOytU13BLBraKUlif',   t: 'MBA Transcript',        cat: 'Academic Papers', d: 'Accounting & Information Systems', lock: true },
+  { id: '10oNgGXP6AZYl8rIgpmJ6k5Dchtjcke60',   t: 'MBA Transcript Notary', cat: 'Academic Papers', d: 'Accounting & Information Systems', lock: true },
+  { id: '1qvD1uFvEgDMrbO-x0EtrWtxpGJDeCB2U',   t: 'MBS Certificate',       cat: 'Academic Papers', d: 'Masters - Management', lock: true },
+  { id: '1a-Ep9WXKkq6dqtYB3u0mEWVdSG0dgbJw',   t: 'MBS Transcript',        cat: 'Academic Papers', d: 'Masters - Management', lock: true },
 
   { id: '1wX6gfxxNcwIkezPwZhk5jCfNvYwtoWoS',   t: 'Training Certificates',    cat: 'Training & Internship',    d: 'Courses and training' },
   { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'Internship Certificates',  cat: 'Training & Internship',    d: 'Courses and training' },
