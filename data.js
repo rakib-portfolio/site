@@ -911,8 +911,8 @@ const DOCS = [
   { id: '1qvD1uFvEgDMrbO-x0EtrWtxpGJDeCB2U',   t: 'MBS Certificate',       cat: 'Academic Papers', d: 'Masters - Management', lock: true },
   { id: '1a-Ep9WXKkq6dqtYB3u0mEWVdSG0dgbJw',   t: 'MBS Transcript',        cat: 'Academic Papers', d: 'Masters - Management', lock: true },
 
-  { id: '1wX6gfxxNcwIkezPwZhk5jCfNvYwtoWoS',   t: 'Training Certificates',    cat: 'Training & Internship',    d: 'Courses and training' },
-  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'Internship Certificates',  cat: 'Training & Internship',    d: 'Courses and training' },
+  { id: '1wX6gfxxNcwIkezPwZhk5jCfNvYwtoWoS',   t: 'Training Certificates',    cat: 'Training & Internship',    d: 'Courses and training', lock: true },
+  { id: '144SvlybyIEuqGwa5b7qO7p1Ky52Ifyva',   t: 'Internship Certificates',  cat: 'Training & Internship',    d: 'Courses and training', lock: true },
   { id: 'YOUR_FILE_ID_EXP',   t: 'Experience Certificates',  cat: 'Training & Internship',    d: 'Work experience letters' },
   { id: 'YOUR_FILE_ID_REC',   t: 'Recommendation Letter',    cat: 'Training & Internship',    d: 'Reference letter' },
   
